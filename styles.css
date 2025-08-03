@@ -1,0 +1,12 @@
+th,
+td {
+  border: 1px solid red;
+}
+
+#box {
+  width: 100px;
+  height: 100px;
+  background-color: bisque;
+  /* transform: translateX(100px); */
+  transition: transform 0.3s ease;
+}
